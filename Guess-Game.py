@@ -22,3 +22,4 @@ while guess != num:
         print("MUBAREK HO NUMBER MIL GYA")
 
 print("NUMBER THA : ", num)
+input("\nBand karne ke liye Enter dabao...")
